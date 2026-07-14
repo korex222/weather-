@@ -1,0 +1,111 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #4facfe, #00c6fb);
+  padding: 20px;
+}
+.container {
+  background-color: rgba(255, 255, 255, 0.18);
+  width: 70%;
+  max-width: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 15px;
+  padding: 30px;
+  color: #fff;
+}
+.search-side {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.city-input {
+  flex: 1;
+  padding: 14px 18px;
+  border: none;
+  outline: none;
+  border-radius: 50px;
+  font-size: 16px;
+  background: rgba(255, 255, 255, 0.8);
+  color: #333;
+}
+
+.city-input::placeholder {
+  color: #666;
+}
+.search-btn {
+  width: 55px;
+  height: 55px;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  background: #fff;
+  color: #4facfe;
+  font-size: 20px;
+  transition: 1s;
+}
+
+.search-btn:hover {
+  transform: scale(40.5s);
+  background: #4facfe;
+  color: #fff;
+}
+
+.weather-box {
+  text-align: center;
+}
+
+.weather-icon {
+  width: 140px;
+  margin-bottom: 15px;
+}
+
+.temperature {
+  font-size: 70px;
+  font-weight: 600;
+}
+
+.city-name {
+  margin-top: 8px;
+  font-size: 32px;
+  font-weight: 20px;
+}
+.description {
+  margin-top: 8px;
+  font-size: 18px;
+  text-transform: capitalize;
+  opacity: 0.9;
+}
+.weather-details {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  margin-left: 20px;
+}
+.datail-card i {
+  font-size: 22px;
+}
+.detail-card h3 {
+  font-size: 22px;
+}
+.detail-card span {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.error-message {
+  display: none;
+  color: red;
+  text-align: center;
+  margin-top: 20px;
+}
